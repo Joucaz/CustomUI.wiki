@@ -1,4 +1,4 @@
-![CustomUI Logo](src/LogoTextCustomUI.png)
+![CustomUI Logo](https://github.com/Joucaz/CustomUI/blob/master/src/LogoTextCustomUI.png)
 
 # Rocket League Plugin
 

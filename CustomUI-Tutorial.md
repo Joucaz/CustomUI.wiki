@@ -117,11 +117,11 @@ Artist Mode allows precise editing of each element within your preset.
    - `Gametime text`
 3. You can edit multiple objects simultaneously.
 
-**PS 1:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.
+**PS:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.
 
 ### Step 5: Sharing Your Preset
 
 1. Zip your preset folder.
-2. Share it on the Discord server (follow the server rules).
+2. Share it on the [Discord server](https://discord.gg/NQ8Qw4Mw2w) (follow the server rules).
 
 

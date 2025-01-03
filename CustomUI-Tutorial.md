@@ -56,24 +56,25 @@ To create your own preset:
 
 1. Open the BakkesMod folder via the BakkesMod window.
 2. Navigate to: `data/CustomUI/Presets/`
-3. Create a new folder for your preset :
-   - Download the template folder from the [template-files](https://discord.gg/j6R2TbYSqX) channel on Discord and paste it here.
+3. Download the folder called `TemplateCustomPreset.zip` from the [template-files](https://discord.gg/j6R2TbYSqX) channel on [Discord](https://discord.gg/NQ8Qw4Mw2w) and paste it here :
    - Rename your folder to match your preset’s name (e.g., `TutoCustomUI`).
    - Your folder must follow this structure:
        ```
        TutoCustomUI
        ├── fonts
-       ├── images.png
+       ├── image1.png
+       ├── image2.png
        └── preset.json
        ```
+
 ### Step 2: Create Your Design
-1. **Start with the Template Files**
-   - Download the template folder from the [template-files](https://discord.gg/j6R2TbYSqX) channel on Discord.
+1. **Start with the Photoshop Template Files**
+   - Download the diiferent Photoshop template that you want to modify from the [template-files](https://discord.gg/j6R2TbYSqX) channel on [Discord](https://discord.gg/NQ8Qw4Mw2w).
    - Modify the template files as needed to design your preset.
 
 2. **Choose Your Font**
    - Download your preferred font and place it inside the `fonts` folder.
-   - Alternatively, use the default font by leaving the `fonts` folder unchanged.
+   - Alternatively, use the default font by leaving the `fonts` folder empty.
 
 ### Step 3: Editing the `preset.json` File
 
@@ -87,7 +88,7 @@ The `preset.json` file serves as the blueprint for your design. Key components i
 1. Open the `preset.json` file in a text editor (e.g., Notepad, Visual Studio).
 2. Update the `folderName` field to match your preset’s folder name exactly.
 3. Edit the following fields:
-   - **Font:** Enter the name of the font you wish to use.
+   - **Font:** Enter the name of the font you wish to use or leave empty (`""`) to use the default font.
    - **Image Paths:** Provide the paths to your custom design files:
      - `boostDisplayImage`: The background design for the boost display.
      - `boostTextureImage`: The texture for the exact amount of boost.
@@ -96,9 +97,8 @@ The `preset.json` file serves as the blueprint for your design. Key components i
      - Set to `"Texture"` and provide the path to your texture file in `boostTextureImage`.
      - Set to `"Circle"` and leave `boostTextureImage` empty (`""`).
 
-**Important 1:** Avoid modifying other parts of the file to prevent potential issues.
-
-**Important 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
+**PS 1:** Avoid modifying other parts of the file to prevent potential issues.
+**PS 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
 
 ### Step 4: Using Artist Mode
 
@@ -108,16 +108,16 @@ Artist Mode allows precise editing of each element within your preset.
 #### Steps:
 1. Enable Artist Mode in the CustomUI window.
 2. You can now edit each item individually, adjusting its position, size, and color for text:
-   - Background boost image
-   - Texture boost image
-   - Boost text
-   - Background score image
-   - Text for your team’s score
-   - Text for the opposite team's score
-   - Gametime text
+   - `Background boost image`
+   - `Texture boost image`
+   - `Boost text`
+   - `Background score image`
+   - `Text for your team’s score`
+   - `Text for the opposite team's score`
+   - `Gametime text`
 3. You can edit multiple objects simultaneously.
 
-**Important 1:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.
+**PS 1:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.
 
 ### Step 5: Sharing Your Preset
 

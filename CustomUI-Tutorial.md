@@ -7,13 +7,13 @@
 
 ### Install BakkesMod and CustomUI
 
-First things first, make sure you have BakkesMod installed. If not, you can download it from their [official website](https://bakkesmod.com). Once that’s done, download the CustomUI plugin.
+First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. If not, you can download it from their [official website](https://bakkesmod.com). Once that’s done, download the [**CustomUI plugin**](#).
 Then start BakkesMod and Rocket League.
 
 ### 📜 Table of Contents
 - [How to use](#how-to-use)
 - [Import a different preset](#how-to-import-different-presets)
-- [Create a new preset](#step-3-adjusting-the-ui)
+- [Create a new preset](#how-to-create-your-own-preset)
 
 # How to use
 
@@ -30,26 +30,26 @@ Then start BakkesMod and Rocket League.
 Once you’re in-game, you’ll see the UI appear. If it’s not positioned or sized how you want, don’t panic—that depends on your screen resolution and Rocket League’s interface scale.
 
 1. Press `F3` to open the CustomUI settings.
-2. Choose a preset. You can find pre-made presets shared by others in the Discord server.
+2. Choose a preset. You can find [starting presets](https://discord.gg/hPt2MZfGJU) in the [Discord](https://discord.gg/NQ8Qw4Mw2w) server.
 3. Use the Item Selector to pick which groups of items you want to display. You can even add multiple groups by clicking the `+` button on the right.
 4. Adjust the position and size of each element to fit your setup.
 
-**Pro Tip:** Don’t forget to hit Save, or your changes won’t stick!
+**Pro Tip:** Don’t forget to hit Save, or your changes won’t apply!
 
 # How to import different Presets
 
 You can also import presets created by graphic designers, friends, or anyone who shares their setup.
 
-1. Head to the Discord server where presets are shared.
+1. Go to the [Discord server](https://discord.gg/NQ8Qw4Mw2w) and navigate to the [Your Presets](https://discord.gg/dsvJKJkwfw) channel to access shared presets
 2. Download the preset folder from a trusted source (only verified files shared via Drive links are accepted in the Discord).
 3. Copy and paste the downloaded folder into the correct location:
 
     - Open the BakkesMod folder (you can access it via the BakkesMod window).
     - Navigate to `data/CustomUI/Presets/` and paste the folder here.
 
-4. Refresh or relaunch Rocket League, and you’re good to go! Follow the same steps as before to tweak the position and size.
+4. Refresh or relaunch Rocket League, select the preset name and you’re good to go! Follow the same steps as before to tweak the position and size.
 
-# How to Create a Preset with CustomUI
+# How to Create your own preset
 
 ### Step 1: Setting Up Your Folder
 To create your own preset:
@@ -57,18 +57,18 @@ To create your own preset:
 1. Open the BakkesMod folder via the BakkesMod window.
 2. Navigate to: `data/CustomUI/Presets/`
 3. Create a new folder for your preset :
-   - Download the template folder from the "Template-files" channel on Discord and paste it here.
+   - Download the template folder from the [template-files](https://discord.gg/j6R2TbYSqX) channel on Discord and paste it here.
    - Rename your folder to match your preset’s name (e.g., `TutoCustomUI`).
    - Your folder must follow this structure:
        ```
-       YourPluginName
+       TutoCustomUI
        ├── fonts
        ├── images.png
        └── preset.json
        ```
 ### Step 2: Create Your Design
 1. **Start with the Template Files**
-   - Download the template folder from the "Template-files" channel on Discord.
+   - Download the template folder from the [template-files](https://discord.gg/j6R2TbYSqX) channel on Discord.
    - Modify the template files as needed to design your preset.
 
 2. **Choose Your Font**
@@ -98,7 +98,7 @@ The `preset.json` file serves as the blueprint for your design. Key components i
 
 **Important 1:** Avoid modifying other parts of the file to prevent potential issues.
 
-**Important 2:** To link images inside the folder, use the format `"YourFolderName\\YourImageName.png"`.
+**Important 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
 
 ### Step 4: Using Artist Mode
 

@@ -5,7 +5,7 @@
 ### 🚀 Introduction  
 [**CustomUI**](#) is a plugin that allows players to create and display their own custom user interface (UI) directly inside [**Rocket League**](https://www.rocketleague.com/fr). This plugin gives players the freedom to design unique visual elements by adding a personal touch to the interface.
 
-### Install BakkesMod and CustomUI
+### 📦 Install BakkesMod and CustomUI
 
 First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. If not, you can download it from their [official website](https://bakkesmod.com). Once that’s done, download the [**CustomUI plugin**](#).
 Then start BakkesMod and Rocket League.
@@ -17,7 +17,7 @@ Then start BakkesMod and Rocket League.
 
 # How to use
 
-### Step 1: Bind a key to open the CustomUI window inside the game
+### 🕹️ Step 1: Bind a key to open the CustomUI window inside the game
 
 1. Inside Rocket League, open the BakkesMod settings by pressing `F2`.
 2. Navigate to `Plugins > CustomUI`.
@@ -25,7 +25,7 @@ Then start BakkesMod and Rocket League.
 
 **PS:** The UI only appears when it’s needed—like the Boost UI in Freeplay or the full interface during matches. To set it up, the easiest way is to start a private match where the UI will show up.
 
-### Step 2: Adjusting the UI
+### ⚙️ Step 2: Adjusting the UI
 
 Once you’re in-game, you’ll see the UI appear. If it’s not positioned or sized how you want, don’t panic—that depends on your screen resolution and Rocket League’s interface scale.
 
@@ -51,7 +51,7 @@ You can also import presets created by graphic designers, friends, or anyone who
 
 # How to Create your own preset
 
-### Step 1: Setting Up Your Folder
+### 📁 Step 1: Setting Up Your Folder
 To create your own preset:
 
 1. Open the BakkesMod folder via the BakkesMod window.
@@ -67,7 +67,7 @@ To create your own preset:
        └── preset.json
        ```
 
-### Step 2: Create Your Design
+### 🖌️ Step 2: Create Your Design
 1. **Start with the Photoshop Template Files**
    - Download the diiferent Photoshop template that you want to modify from the [template-files](https://discord.gg/j6R2TbYSqX) channel on [Discord](https://discord.gg/NQ8Qw4Mw2w).
    - Modify the template files as needed to design your preset.
@@ -76,7 +76,7 @@ To create your own preset:
    - Download your preferred font and place it inside the `fonts` folder.
    - Alternatively, use the default font by leaving the `fonts` folder empty.
 
-### Step 3: Editing the `preset.json` File
+### 📝 Step 3: Editing the `preset.json` File
 
 #### File Overview
 The `preset.json` file serves as the blueprint for your design. Key components include:
@@ -100,7 +100,7 @@ The `preset.json` file serves as the blueprint for your design. Key components i
 **PS 1:** Avoid modifying other parts of the file to prevent potential issues.
 **PS 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
 
-### Step 4: Using Artist Mode
+### 🖼️ Step 4: Using Artist Mode
 
 #### Purpose:
 Artist Mode allows precise editing of each element within your preset.
@@ -119,7 +119,7 @@ Artist Mode allows precise editing of each element within your preset.
 
 **PS:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.
 
-### Step 5: Sharing Your Preset
+### 🌍 Step 5: Sharing Your Preset
 
 1. Zip your preset folder.
 2. Share it on the [Discord server](https://discord.gg/NQ8Qw4Mw2w) (follow the server rules).

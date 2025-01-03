@@ -38,7 +38,7 @@ Once you’re in-game, you’ll see the UI appear. If it’s not positioned or s
 
 # How to import different Presets
 
-You can also import presets created by graphic designers, friends, or anyone who shares their setup.
+📤 You can also import presets created by graphic designers, friends, or anyone who shares their setup.
 
 1. Go to the [Discord server](https://discord.gg/NQ8Qw4Mw2w) and navigate to the [Your Presets](https://discord.gg/dsvJKJkwfw) channel to access shared presets
 2. Download the preset folder from a trusted source (only verified files shared via Drive links are accepted in the Discord).

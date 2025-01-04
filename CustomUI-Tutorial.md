@@ -7,7 +7,7 @@
 
 ### 📦 Install BakkesMod and CustomUI
 
-First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. If not, you can download it from their [official website](https://bakkesmod.com). Once that’s done, download the [**CustomUI plugin**](#).
+First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. Once that’s done, download the [**CustomUI plugin**](#).
 Then start BakkesMod and Rocket League.
 
 ### 📜 Table of Contents
@@ -23,6 +23,8 @@ Then start BakkesMod and Rocket League.
 2. Navigate to `Plugins > CustomUI`.
 3. Bind a key to open the CustomUI window. By default, it’s usually set to `F3`, but feel free to change it to any key you prefer.
 
+![F2 Menu](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/F2Menu.png)
+
 **PS:** The UI only appears when it’s needed—like the Boost UI in Freeplay or the full interface during matches. To set it up, the easiest way is to start a private match where the UI will show up.
 
 ### ⚙️ Step 2: Adjusting the UI
@@ -34,6 +36,8 @@ Once you’re in-game, you’ll see the UI appear. If it’s not positioned or s
 3. Use the Item Selector to pick which groups of items you want to display. You can even add multiple groups by clicking the `+` button on the right.
 4. Adjust the position and size of each element to fit your setup.
 
+![Position All](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/EditPosition&ScoreAll.png)
+
 **Pro Tip:** Don’t forget to hit Save, or your changes won’t apply!
 
 # How to import different Presets
@@ -44,8 +48,10 @@ Once you’re in-game, you’ll see the UI appear. If it’s not positioned or s
 2. Download the preset folder from a trusted source (only verified files shared via Drive links are accepted in the Discord).
 3. Copy and paste the downloaded folder into the correct location:
 
-    - Open the BakkesMod folder (you can access it via the BakkesMod window).
-    - Navigate to `data/CustomUI/Presets/` and paste the folder here.
+   - Open the BakkesMod folder (you can access it via the BakkesMod window).  
+     ![BakkesMod Folder](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/BakkesModFolder.png)  
+   - Navigate to `data/CustomUI/Presets/` and paste the folder here.
+
 
 4. Refresh or relaunch Rocket League, select the preset name and you’re good to go! Follow the same steps as before to tweak the position and size.
 

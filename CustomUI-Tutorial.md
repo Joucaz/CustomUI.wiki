@@ -48,10 +48,8 @@ Once you’re in-game, you’ll see the UI appear. If it’s not positioned or s
 2. Download the preset folder from a trusted source (only verified files shared via Drive links are accepted in the Discord).
 3. Copy and paste the downloaded folder into the correct location:
 
-   - Open the BakkesMod folder (you can access it via the BakkesMod window).  
-     ![BakkesMod Folder](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/BakkesModFolder.png)  
+   - Open the BakkesMod folder (you can access it via the BakkesMod window).
    - Navigate to `data/CustomUI/Presets/` and paste the folder here.
-
 
 4. Refresh or relaunch Rocket League, select the preset name and you’re good to go! Follow the same steps as before to tweak the position and size.
 
@@ -103,6 +101,8 @@ The `preset.json` file serves as the blueprint for your design. Key components i
      - Set to `"Texture"` and provide the path to your texture file in `boostTextureImage`.
      - Set to `"Circle"` and leave `boostTextureImage` empty (`""`).
 
+![JSON File](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/JsonFile.png)
+
 **PS 1:** Avoid modifying other parts of the file to prevent potential issues.
 **PS 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
 
@@ -113,6 +113,7 @@ Artist Mode allows precise editing of each element within your preset.
 
 #### Steps:
 1. Enable Artist Mode in the CustomUI window.
+#### ![Artist Mode](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/ArtistMode.png)
 2. You can now edit each item individually, adjusting its position, size, and color for text:
    - `Background boost image`
    - `Texture boost image`
@@ -121,6 +122,9 @@ Artist Mode allows precise editing of each element within your preset.
    - `Text for your team’s score`
    - `Text for the opposite team's score`
    - `Gametime text`
+
+#### ![Items Artist Mode](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/ItemsArtistMode.png)
+
 3. You can edit multiple objects simultaneously.
 
 **PS:** Disable Artist Mode when you're finished to ensure only the boost and score elements are modified together.

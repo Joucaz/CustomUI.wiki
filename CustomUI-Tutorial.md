@@ -12,7 +12,7 @@ Then start BakkesMod and Rocket League.
 
 ### 📜 Table of Contents
 - [How to use](#how-to-use)
-- [Import a different preset](#how-to-import-different-presets)
+- [Import different presets](#how-to-import-different-presets)
 - [Create a new preset](#how-to-create-your-own-preset)
 
 # How to use

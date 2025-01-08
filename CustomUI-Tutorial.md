@@ -3,11 +3,11 @@
 # Rocket League Plugin
 
 ### 🚀 Introduction  
-[**CustomUI**](#) is a plugin that allows players to create and display their own custom user interface (UI) directly inside [**Rocket League**](https://www.rocketleague.com/fr). This plugin gives players the freedom to design unique visual elements by adding a personal touch to the interface.
+[**CustomUI**](https://bakkesplugins.com/plugins/view/503) is a plugin that allows players to create and display their own custom user interface (UI) directly inside [**Rocket League**](https://www.rocketleague.com/fr). This plugin gives players the freedom to design unique visual elements by adding a personal touch to the interface.
 
 ### 📦 Install BakkesMod and CustomUI
 
-First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. Once that’s done, download the [**CustomUI plugin**](#).
+First things first, make sure you have [**BakkesMod**](https://bakkesmod.com) installed. Once that’s done, download the [**CustomUI plugin**](https://bakkesplugins.com/plugins/view/503).
 Then start BakkesMod and Rocket League.
 
 ### 📜 Table of Contents

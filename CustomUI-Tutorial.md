@@ -103,7 +103,7 @@ The `preset.json` file serves as the blueprint for your design. Key components i
 
 ![JSON File](https://github.com/Joucaz/CustomUI/blob/master/src/Wiki/JsonFile.png)
 
-**PS 1:** Avoid modifying other parts of the file to prevent potential issues.
+**PS 1:** Avoid modifying other parts of the file to prevent potential issues.  
 **PS 2:** To link images inside the folder, use the format `"TutoCustomUI\\YourImageName.png"`.
 
 ### 🖼️ Step 4: Using Artist Mode
